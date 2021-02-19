@@ -1,0 +1,32 @@
+RealTime wiki.
+
+
+**Table of contents**
+> **Intro**
+ 
+
+This plugin was written with the purpose of providing a more 
+realistic gameplay function to the game Minecraft.
+it also adds synced time and weather data from the local area of the host of choice.
+
+
+
+
+
+
+
+
+
+
+
+
+> **Authors**
+
+* Main author Cynadyde
+* co-written by Bizroomba
+
+
+
+ 
+
+
