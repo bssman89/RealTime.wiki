@@ -71,9 +71,9 @@ Here are the plugin's commands:
 > Sets whether or not weather is being synced.  
 > Permission: *realtime.mod*
 
-##### `/realtime setweathercity <city> [<profile>]`
+##### `/realtime setweathercity <"city..."> [<profile>]`
 > Sets the real-life city that weather is being synced to.  
-> City should be in the form `<City Name>[, <Country>]`  
+> City should quoted if it contains spaces.  
 > Permission: *realtime.mod*
 
 ## Config Commands
