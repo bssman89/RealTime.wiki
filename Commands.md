@@ -14,12 +14,12 @@ Here are the plugin's commands:
 > Stops syncing the chosen world.  
 > Permission: *realtime.mod*
 
-##### `/realtime updatetime [<profile>]`
-> Fetches and updates in-game time using the system time.  
+##### `/realtime forcesync`
+> Updates the game time and weather.  
 > Permission: *realtime.mod*
 
-##### `/realtime updateweather [<profile>]`
-> Fetches and updates in-game weather using openweathermap.org.  
+##### `/realtime fetchweather`
+> Fetches the current real-life using openweathermap.org.  
 > Permission: *realtime.mod*
 
 ## Settings Commands
