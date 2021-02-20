@@ -81,6 +81,10 @@ Here are the plugin's commands:
 > City should quoted if it contains spaces.  
 > Permission: *realtime.mod*
 
+##### `/realtime listprofiles`
+> Shows a list of all settings profiles that have custom values.  
+> Permission: *realtime.mod*
+
 ##### `/realtime copyprofile <from> <to>`
 > Copies all the settings from one profile to another.  
 > Permission: *realtime.mod*
