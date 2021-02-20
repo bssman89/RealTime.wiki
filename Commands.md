@@ -15,11 +15,11 @@ Here are the plugin's commands:
 > Permission: *realtime.mod*
 
 ##### `/realtime forcesync`
-> Updates the game time and weather.  
+> Manually updates the game time and weather.  
 > Permission: *realtime.mod*
 
 ##### `/realtime fetchweather`
-> Fetches the current real-life using openweathermap.org.  
+> Manually fetches the current real-life using openweathermap.org.  
 > Permission: *realtime.mod*
 
 ## Settings Commands
