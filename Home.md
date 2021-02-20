@@ -1,5 +1,7 @@
 # Welcome to the RealTime plugin wiki!
 
+![](https://github.com/bssman89/RealTime/blob/master/media/real.png?raw=true)
+
 ## Table of contents
 - [**Intro**](https://github.com/bssman89/RealTime/wiki/Home#Intro)
 - [**Authors**](https://github.com/bssman89/RealTime/wiki/Home#Authors)
