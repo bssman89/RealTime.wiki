@@ -35,6 +35,6 @@ settings:
     # whether or not to enable world weather sync
     sync-weather: false
     
-    # the <city name>[, <country>] for weather sync
+    # the city name for weather sync
     weather-city: ""
 ```
