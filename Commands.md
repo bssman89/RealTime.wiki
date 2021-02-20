@@ -76,6 +76,19 @@ Here are the plugin's commands:
 > City should quoted if it contains spaces.  
 > Permission: *realtime.mod*
 
+##### `/realtime setweathercity <"city..."> [<profile>]`
+> Sets the real-life city that weather is being synced to.  
+> City should quoted if it contains spaces.  
+> Permission: *realtime.mod*
+
+##### `/realtime copyprofile <from> <to>`
+> Copies all the settings from one profile to another.  
+> Permission: *realtime.mod*
+
+##### `/realtime clearprofile <profile>`
+> Deletes all the set values for a profile.  
+> Permission: *realtime.mod*
+
 ## Config Commands
 
 ##### `/realtime reloadconfig`
