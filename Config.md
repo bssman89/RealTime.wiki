@@ -10,12 +10,12 @@ config-autosave-period: 24000
 # the openweathermap.org api key
 weather-api-key: ""
 
+# the number of ticks between weather updates (int > 1200)
+weather-fetch-period: 1200
+
 # the affected worlds and their settings profile
 worlds:
   world: default
-
-# the number of ticks between weather updates (int > 1200)
-weather-fetch-period: 1200
 
 # the plugin's settings profiles
 settings:
