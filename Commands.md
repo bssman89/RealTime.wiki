@@ -79,7 +79,7 @@ Here are the plugin's commands:
 ##### `/realtime setweathercity <"city..."> [<profile>]`
 > Sets the real-life city that weather is being synced to.  
 > City should be quoted if it contains spaces.  
-> IMPORTANT: read the [Weather Sync](https://github.com/bssman89/RealTime/wiki/Weather-Sync) page if you are having trouble
+> IMPORTANT: read the [Weather Sync](https://github.com/bssman89/RealTime/wiki/Weather-Sync) page if you are having trouble.  
 > Permission: *realtime.mod*
 
 ##### `/realtime listprofiles`
