@@ -23,10 +23,10 @@ settings:
     # whether or not to enable world gametime sync
     sync-time: true
     
-    # the iso date-time for time zero
-    time-zero: "1-01-01T00:00:00"
+    # the iso date-time that corresponds to gametime 0
+    time-zero: "0001-01-01T00:00:00"
     
-    # the daytime offset from real life
+    # the daytime offset in ticks from real life
     time-offset: 0
     
     # the speed multiplier from real life
