@@ -19,7 +19,7 @@ Here are the plugin's commands:
 > Permission: *realtime.mod*
 
 ##### `/realtime fetchweather`
-> Manually fetches the current real-life using openweathermap.org.  
+> Manually fetches the latest real-life weather.  
 > Permission: *realtime.mod*
 
 ## Settings Commands
@@ -69,11 +69,6 @@ Here are the plugin's commands:
 
 ##### `/realtime setsyncweather (true|false) [<profile>]`
 > Sets whether or not weather is being synced.  
-> Permission: *realtime.mod*
-
-##### `/realtime setweathercity <"city..."> [<profile>]`
-> Sets the real-life city that weather is being synced to.  
-> City should quoted if it contains spaces.  
 > Permission: *realtime.mod*
 
 ##### `/realtime setweathercity <"city..."> [<profile>]`
