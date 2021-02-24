@@ -7,6 +7,7 @@
 - [**Authors**](https://github.com/bssman89/RealTime/wiki/Home#Authors)
 - [**Config**](https://github.com/bssman89/RealTime/wiki/Config)
 - [**Commands**](https://github.com/bssman89/RealTime/wiki/Commands)
+- [**Weather-Sync**](https://github.com/bssman89/RealTime/wiki/Weather-Sync)
 
 ---
 
