@@ -4,7 +4,7 @@
 
 ## Table of contents
 - [**Intro**](https://github.com/bssman89/RealTime/wiki/Home#Intro)
-- [**Authors**](https://github.com/bssman89/RealTime/wiki/Home#Authors)
+- [**Authors**](https://github.com/bssman89/RealTime/wiki/Authors)
 - [**Config**](https://github.com/bssman89/RealTime/wiki/Config)
 - [**Commands**](https://github.com/bssman89/RealTime/wiki/Commands)
 - [**Weather-Sync**](https://github.com/bssman89/RealTime/wiki/Weather-Sync)
